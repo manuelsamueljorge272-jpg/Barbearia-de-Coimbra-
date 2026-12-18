@@ -1,0 +1,8 @@
+{
+  "name": "Barbearia de Coimbra",
+  "description": "Barbearia de Coimbra — Tradição & Estilo no centro de Coimbra. Cortes, degradê, barba e marcação direta por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

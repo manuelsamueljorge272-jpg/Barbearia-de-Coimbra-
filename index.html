@@ -1,0 +1,2594 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Barbearia de Coimbra | Corte, degradê e barba no centro de Coimbra</title>
+    <meta
+      name="description"
+      content="Barbearia de Coimbra na Rua do Carmo, 90. Cortes de cabelo, degradê, barba e desenhos com atendimento atento. Marque já pelo WhatsApp."
+    />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_PT" />
+    <meta property="og:site_name" content="Barbearia de Coimbra" />
+    <meta property="og:title" content="Barbearia de Coimbra | Corte, degradê e barba no centro de Coimbra" />
+    <meta
+      property="og:description"
+      content="Tradição &amp; Estilo na Rua do Carmo, 90, em Coimbra. Cortes clássicos, degradês definidos e barba. Marque pelo WhatsApp."
+    />
+    <meta property="og:image" content="/assets/aistudio/1797550331565_7baab33e.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Barbearia de Coimbra | Corte, degradê e barba no centro de Coimbra" />
+    <meta
+      name="twitter:description"
+      content="Tradição &amp; Estilo na Rua do Carmo, 90, em Coimbra. Cortes clássicos, degradês definidos e barba."
+    />
+    <meta name="twitter:image" content="/assets/aistudio/1797550331565_7baab33e.jpg" />
+
+    <!-- Google Fonts: Playfair Display & DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Dados Estruturados Schema.org (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BarberShop",
+        "name": "Barbearia de Coimbra",
+        "description": "Barbearia clássica com estilo atual no centro de Coimbra. Cortes de cabelo, degradê, barba, desenhos e riscos, e cabelo cacheado e afro.",
+        "image": "/assets/aistudio/1797550331565_7baab33e.jpg",
+        "telephone": "+351920316956",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "R. do Carmo 90",
+          "addressLocality": "Coimbra",
+          "postalCode": "3000-098",
+          "addressCountry": "PT"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 40.2116718,
+          "longitude": -8.4322553
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+            "opens": "10:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Friday",
+            "opens": "10:00",
+            "closes": "13:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Friday",
+            "opens": "15:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "10:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Sunday",
+            "opens": "12:00",
+            "closes": "19:00"
+          }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/barbeariadecoimbra97/"
+        ]
+      }
+    </script>
+
+    <style>
+      :root {
+        --bg-canvas: #10151f;
+        --bg-surface: #161d2b;
+        --bg-surface-alt: #1b2435;
+        --text-primary: #f4f6f9;
+        --text-secondary: #b8c2d4;
+        --text-muted: #8f9bb0;
+        --gold: #c9a24b;
+        --gold-hover: #dab45f;
+        --gold-ink: #10151f;
+        --border-subtle: rgba(244, 246, 249, 0.1);
+        --border-gold: rgba(201, 162, 75, 0.28);
+        --pole-red: #b92b34;
+        --pole-blue: #2155a4;
+        --pole-white: #eef2f7;
+        --error: #f28b82;
+        --error-bg: rgba(185, 43, 52, 0.16);
+        --success: #8dd9a8;
+        --success-bg: rgba(44, 128, 79, 0.18);
+        --radius-sm: 6px;
+        --radius-md: 10px;
+        --radius-lg: 14px;
+        --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+        --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        --header-height: 64px;
+        --transition-fast: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: calc(var(--header-height) + 20px);
+        background-color: var(--bg-canvas);
+        color: var(--text-primary);
+      }
+
+      body {
+        margin: 0;
+        font-family: var(--font-body);
+        font-size: 1rem;
+        line-height: 1.65;
+        color: var(--text-primary);
+        background-color: var(--bg-canvas);
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+        color: inherit;
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--gold);
+        outline-offset: 3px;
+      }
+
+      .skip-link {
+        position: absolute;
+        left: -9999px;
+        top: 0;
+        background: var(--gold);
+        color: var(--gold-ink);
+        padding: 0.75rem 1.25rem;
+        font-weight: 700;
+        z-index: 200;
+        border-radius: 0 0 var(--radius-sm) 0;
+      }
+
+      .skip-link:focus {
+        left: 0;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1120px;
+        margin-inline: auto;
+        padding-inline: 1.25rem;
+      }
+
+      @media (min-width: 768px) {
+        .container {
+          padding-inline: 2rem;
+        }
+      }
+
+      /* Filete fino inspirado no poste de barbeiro */
+      .barber-stripe {
+        height: 3px;
+        width: 100%;
+        background: repeating-linear-gradient(
+          -55deg,
+          var(--pole-red) 0px,
+          var(--pole-red) 14px,
+          var(--pole-white) 14px,
+          var(--pole-white) 24px,
+          var(--pole-blue) 24px,
+          var(--pole-blue) 38px,
+          var(--pole-white) 38px,
+          var(--pole-white) 48px
+        );
+        opacity: 0.78;
+      }
+
+      .gold-rule {
+        height: 1px;
+        border: 0;
+        margin: 0;
+        background: linear-gradient(
+          90deg,
+          transparent 0%,
+          var(--border-gold) 20%,
+          var(--border-gold) 80%,
+          transparent 100%
+        );
+      }
+
+      .section {
+        padding-block: 3.5rem;
+      }
+
+      @media (min-width: 768px) {
+        .section {
+          padding-block: 4.75rem;
+        }
+      }
+
+      .section-header {
+        margin-bottom: 2rem;
+        max-width: 42rem;
+      }
+
+      .section-eyebrow {
+        display: block;
+        font-size: 0.8125rem;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        color: var(--gold);
+        margin-bottom: 0.5rem;
+      }
+
+      .section-title {
+        font-family: var(--font-display);
+        font-weight: 700;
+        font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+        line-height: 1.18;
+        color: var(--text-primary);
+        margin: 0 0 0.75rem;
+        text-wrap: balance;
+      }
+
+      .section-lead {
+        margin: 0;
+        color: var(--text-secondary);
+        font-size: 1.025rem;
+        max-width: 62ch;
+      }
+
+      /* Botões com mínimo 44px de altura */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.55rem;
+        min-height: 46px;
+        padding: 0.75rem 1.35rem;
+        border-radius: var(--radius-sm);
+        font-weight: 700;
+        font-size: 0.95rem;
+        line-height: 1.2;
+        text-decoration: none;
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        border: 1px solid transparent;
+        transition:
+          background-color var(--transition-fast),
+          border-color var(--transition-fast),
+          color var(--transition-fast),
+          transform var(--transition-fast);
+      }
+
+      .btn:active {
+        transform: translateY(1px);
+      }
+
+      .btn-primary {
+        background-color: var(--gold);
+        color: var(--gold-ink);
+        border-color: var(--gold);
+      }
+
+      .btn-primary:hover {
+        background-color: var(--gold-hover);
+        border-color: var(--gold-hover);
+      }
+
+      .btn-secondary {
+        background-color: transparent;
+        color: var(--text-primary);
+        border-color: var(--border-gold);
+      }
+
+      .btn-secondary:hover {
+        background-color: rgba(201, 162, 75, 0.1);
+        border-color: var(--gold);
+        color: var(--gold-hover);
+      }
+
+      .btn-ghost {
+        background-color: var(--bg-surface-alt);
+        color: var(--text-primary);
+        border-color: var(--border-subtle);
+      }
+
+      .btn-ghost:hover {
+        border-color: var(--border-gold);
+        color: var(--gold-hover);
+      }
+
+      /* 1. Topo fixo */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background-color: rgba(16, 21, 31, 0.94);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--border-gold);
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        min-height: var(--header-height);
+      }
+
+      .brand-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.7rem;
+        text-decoration: none;
+        min-width: 0;
+        flex-shrink: 0;
+      }
+
+      .brand-logo-wrap {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        overflow: hidden;
+        background-color: var(--bg-canvas);
+        border: 1px solid var(--border-gold);
+        display: grid;
+        place-items: center;
+        flex-shrink: 0;
+      }
+
+      .brand-logo-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        mix-blend-mode: lighten;
+      }
+
+      .brand-name {
+        font-family: var(--font-display);
+        font-weight: 700;
+        font-size: 1.05rem;
+        letter-spacing: 0.01em;
+        color: var(--text-primary);
+        white-space: nowrap;
+      }
+
+      .header-nav {
+        display: none;
+        align-items: center;
+        gap: 1.75rem;
+      }
+
+      .header-nav a {
+        text-decoration: none;
+        font-size: 0.9375rem;
+        font-weight: 500;
+        color: var(--text-secondary);
+        white-space: nowrap;
+        flex-shrink: 0;
+        padding-block: 0.25rem;
+        border-bottom: 1px solid transparent;
+        transition: color var(--transition-fast), border-color var(--transition-fast);
+      }
+
+      .header-nav a:hover {
+        color: var(--gold);
+        border-bottom-color: var(--gold);
+      }
+
+      .header-cta {
+        min-height: 44px;
+        padding: 0.55rem 0.95rem;
+        font-size: 0.875rem;
+      }
+
+      @media (min-width: 900px) {
+        .header-nav {
+          display: flex;
+        }
+
+        .brand-name {
+          font-size: 1.15rem;
+        }
+
+        .header-cta {
+          padding: 0.6rem 1.15rem;
+          font-size: 0.9rem;
+        }
+      }
+
+      /* 2. Hero */
+      .hero {
+        padding-block: 2.5rem 3.5rem;
+        position: relative;
+      }
+
+      @media (min-width: 900px) {
+        .hero {
+          padding-block: 4rem 4.75rem;
+        }
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2.25rem;
+        align-items: center;
+      }
+
+      @media (min-width: 900px) {
+        .hero-grid {
+          grid-template-columns: 1.15fr 0.85fr;
+          gap: 3.5rem;
+        }
+      }
+
+      .hero-copy {
+        order: 2;
+      }
+
+      .hero-emblem {
+        order: 1;
+        display: flex;
+        justify-content: center;
+      }
+
+      @media (min-width: 900px) {
+        .hero-copy {
+          order: 1;
+        }
+
+        .hero-emblem {
+          order: 2;
+          justify-content: flex-end;
+        }
+      }
+
+      .hero-rating {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 0.9375rem;
+        font-weight: 500;
+        color: var(--text-secondary);
+        margin-bottom: 1rem;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .hero-rating svg {
+        color: var(--gold);
+        flex-shrink: 0;
+      }
+
+      .hero-title {
+        font-family: var(--font-display);
+        font-weight: 700;
+        font-size: clamp(2.15rem, 4.5vw, 3.6rem);
+        line-height: 1.1;
+        letter-spacing: -0.01em;
+        color: var(--text-primary);
+        margin: 0 0 1.1rem;
+        text-wrap: balance;
+      }
+
+      .hero-subtitle {
+        margin: 0 0 1.75rem;
+        font-size: 1.075rem;
+        line-height: 1.65;
+        color: var(--text-secondary);
+        max-width: 54ch;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.85rem;
+        margin-bottom: 1.75rem;
+      }
+
+      .hero-actions .btn {
+        min-height: 48px;
+        flex: 1 1 210px;
+      }
+
+      @media (min-width: 540px) {
+        .hero-actions .btn {
+          flex: 0 0 auto;
+        }
+      }
+
+      .hero-meta-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.65rem 1.25rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--border-subtle);
+        font-size: 0.9rem;
+        color: var(--text-secondary);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .hero-meta-sep {
+        color: var(--gold);
+      }
+
+      .emblem-frame {
+        position: relative;
+        width: min(290px, 76vw);
+        aspect-ratio: 1 / 1;
+        border-radius: var(--radius-lg);
+        background: radial-gradient(
+          circle at center,
+          rgba(201, 162, 75, 0.12) 0%,
+          rgba(16, 21, 31, 0) 70%
+        );
+        display: grid;
+        place-items: center;
+        padding: 0.5rem;
+      }
+
+      @media (min-width: 900px) {
+        .emblem-frame {
+          width: min(400px, 100%);
+        }
+      }
+
+      .emblem-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        border-radius: var(--radius-md);
+        mix-blend-mode: lighten;
+      }
+
+      /* 3. Serviços */
+      .services-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+
+      @media (min-width: 640px) {
+        .services-grid {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 1.25rem;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .services-grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .service-card {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-md);
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 1.25rem;
+        transition: border-color var(--transition-fast), transform var(--transition-fast);
+      }
+
+      .service-card:hover {
+        border-color: var(--border-gold);
+        transform: translateY(-2px);
+      }
+
+      .service-index {
+        font-size: 0.8125rem;
+        font-weight: 700;
+        color: var(--gold);
+        font-variant-numeric: tabular-nums;
+        margin-bottom: 0.35rem;
+      }
+
+      .service-name {
+        font-family: var(--font-display);
+        font-size: 1.35rem;
+        font-weight: 700;
+        line-height: 1.25;
+        color: var(--text-primary);
+        margin: 0 0 0.55rem;
+      }
+
+      .service-desc {
+        margin: 0;
+        font-size: 0.95rem;
+        color: var(--text-secondary);
+      }
+
+      .service-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        padding-top: 1rem;
+        border-top: 1px solid var(--border-subtle);
+      }
+
+      .service-price {
+        font-family: var(--font-display);
+        font-size: 1.35rem;
+        font-weight: 700;
+        color: var(--gold);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .service-btn {
+        width: 100%;
+        min-height: 44px;
+        font-size: 0.875rem;
+      }
+
+      .service-footer.has-price .service-btn {
+        width: auto;
+      }
+
+      /* 4. Sobre */
+      .about-panel {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-gold);
+        border-radius: var(--radius-md);
+        padding: 1.75rem;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+        align-items: center;
+      }
+
+      @media (min-width: 768px) {
+        .about-panel {
+          grid-template-columns: 1.5fr 0.9fr;
+          padding: 2.5rem;
+          gap: 3rem;
+        }
+      }
+
+      .about-text p {
+        margin: 0 0 1rem;
+        color: var(--text-secondary);
+        font-size: 1.03rem;
+      }
+
+      .about-text p:last-child {
+        margin-bottom: 0;
+      }
+
+      .about-facts {
+        display: grid;
+        gap: 1rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--border-subtle);
+      }
+
+      @media (min-width: 768px) {
+        .about-facts {
+          padding-top: 0;
+          padding-left: 2rem;
+          border-top: 0;
+          border-left: 1px solid var(--border-subtle);
+        }
+      }
+
+      .about-fact-label {
+        display: block;
+        font-size: 0.8125rem;
+        color: var(--text-muted);
+      }
+
+      .about-fact-value {
+        font-family: var(--font-display);
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: var(--text-primary);
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* 5. Galeria "Os nossos trabalhos" */
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.85rem;
+      }
+
+      @media (min-width: 768px) {
+        .gallery-grid {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 1.25rem;
+        }
+      }
+
+      .gallery-item {
+        position: relative;
+        margin: 0;
+        border-radius: var(--radius-md);
+        overflow: hidden;
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        aspect-ratio: 4 / 5;
+      }
+
+      .gallery-trigger {
+        display: block;
+        width: 100%;
+        height: 100%;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        cursor: pointer;
+        position: relative;
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 22%;
+        transition: transform var(--transition-fast);
+      }
+
+      .gallery-trigger:hover img {
+        transform: scale(1.03);
+      }
+
+      .gallery-caption {
+        position: absolute;
+        inset-inline: 0;
+        bottom: 0;
+        padding: 2rem 0.85rem 0.75rem;
+        background: linear-gradient(to top, rgba(16, 21, 31, 0.92), rgba(16, 21, 31, 0.45) 55%, transparent);
+        color: var(--text-primary);
+        font-size: 0.825rem;
+        line-height: 1.35;
+        text-align: left;
+      }
+
+      .gallery-fallback {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 1rem;
+        text-align: center;
+        color: var(--text-secondary);
+        font-size: 0.875rem;
+        background: linear-gradient(145deg, var(--bg-surface), var(--bg-surface-alt));
+      }
+
+      /* Modal simples da galeria */
+      .lightbox {
+        position: fixed;
+        inset: 0;
+        z-index: 300;
+        background-color: rgba(10, 14, 22, 0.92);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1.25rem;
+      }
+
+      .lightbox[hidden] {
+        display: none;
+      }
+
+      .lightbox-dialog {
+        position: relative;
+        max-width: min(760px, 94vw);
+        max-height: 90vh;
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-gold);
+        border-radius: var(--radius-md);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .lightbox-dialog img {
+        max-height: 75vh;
+        width: auto;
+        max-width: 100%;
+        object-fit: contain;
+        margin-inline: auto;
+        background-color: var(--bg-canvas);
+      }
+
+      .lightbox-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.85rem 1.15rem;
+        border-top: 1px solid var(--border-subtle);
+      }
+
+      .lightbox-caption {
+        margin: 0;
+        font-size: 0.925rem;
+        color: var(--text-secondary);
+      }
+
+      .lightbox-close {
+        min-height: 44px;
+        min-width: 44px;
+        padding: 0.45rem 0.9rem;
+      }
+
+      /* 6. Avaliações */
+      .reviews-banner {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-gold);
+        border-radius: var(--radius-md);
+        padding: 1.75rem;
+      }
+
+      @media (min-width: 768px) {
+        .reviews-banner {
+          padding: 2.25rem;
+        }
+      }
+
+      .reviews-top {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding-bottom: 1.5rem;
+        margin-bottom: 1.5rem;
+        border-bottom: 1px solid var(--border-subtle);
+      }
+
+      .reviews-score-wrap {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.75rem 1rem;
+      }
+
+      .reviews-stars {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.2rem;
+        color: var(--gold);
+      }
+
+      .reviews-headline {
+        font-family: var(--font-display);
+        font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+        font-weight: 700;
+        margin: 0;
+        color: var(--text-primary);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .reviews-points {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+      }
+
+      @media (min-width: 768px) {
+        .reviews-points {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 1.75rem;
+        }
+      }
+
+      .review-point {
+        margin: 0;
+        color: var(--text-secondary);
+        font-size: 0.975rem;
+        padding-top: 0.75rem;
+        border-top: 1px solid var(--border-subtle);
+      }
+
+      /* 7. Marcação por WhatsApp */
+      .booking-layout {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+        align-items: start;
+      }
+
+      @media (min-width: 900px) {
+        .booking-layout {
+          grid-template-columns: 1.25fr 0.75fr;
+          gap: 2.5rem;
+        }
+      }
+
+      .booking-card {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-gold);
+        border-radius: var(--radius-md);
+        padding: 1.5rem;
+      }
+
+      @media (min-width: 768px) {
+        .booking-card {
+          padding: 2.25rem;
+        }
+      }
+
+      .form-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.15rem;
+      }
+
+      @media (min-width: 640px) {
+        .form-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      .field {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+      }
+
+      .field-full {
+        grid-column: 1 / -1;
+      }
+
+      .field label {
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: var(--text-primary);
+      }
+
+      .field-control {
+        width: 100%;
+        min-height: 46px;
+        padding: 0.65rem 0.85rem;
+        border-radius: var(--radius-sm);
+        border: 1px solid var(--border-subtle);
+        background-color: var(--bg-canvas);
+        color: var(--text-primary);
+        font-size: 1rem;
+        transition: border-color var(--transition-fast);
+      }
+
+      .field-control:hover {
+        border-color: rgba(201, 162, 75, 0.5);
+      }
+
+      .field-control:focus {
+        border-color: var(--gold);
+        outline: none;
+        box-shadow: 0 0 0 2px rgba(201, 162, 75, 0.25);
+      }
+
+      .field-control[aria-invalid="true"] {
+        border-color: var(--error);
+      }
+
+      textarea.field-control {
+        min-height: 88px;
+        resize: vertical;
+      }
+
+      /* Garantir que o ícone do calendário fica legível em fundo escuro */
+      input[type="date"]::-webkit-calendar-picker-indicator {
+        filter: invert(0.9);
+        cursor: pointer;
+      }
+
+      .field-hint {
+        font-size: 0.825rem;
+        color: var(--text-muted);
+        margin: 0;
+      }
+
+      .field-error {
+        font-size: 0.85rem;
+        color: var(--error);
+        margin: 0;
+        min-height: 1.15em;
+      }
+
+      .form-error-summary {
+        margin-top: 1rem;
+        padding: 0.85rem 1rem;
+        border-radius: var(--radius-sm);
+        background-color: var(--error-bg);
+        border: 1px solid rgba(242, 139, 130, 0.45);
+        color: var(--error);
+        font-size: 0.925rem;
+      }
+
+      .form-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.85rem;
+        margin-top: 1.35rem;
+      }
+
+      .form-actions .btn {
+        min-height: 48px;
+        flex: 1 1 220px;
+      }
+
+      .booking-confirmation {
+        margin-top: 1.25rem;
+        padding: 1.15rem;
+        border-radius: var(--radius-sm);
+        background-color: var(--success-bg);
+        border: 1px solid rgba(141, 217, 168, 0.45);
+        color: var(--text-primary);
+      }
+
+      .booking-confirmation strong {
+        display: block;
+        color: var(--success);
+        margin-bottom: 0.35rem;
+      }
+
+      .booking-confirmation p {
+        margin: 0 0 0.85rem;
+        font-size: 0.925rem;
+        color: var(--text-secondary);
+      }
+
+      .booking-aside {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-md);
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1.25rem;
+      }
+
+      .aside-title {
+        font-family: var(--font-display);
+        font-size: 1.25rem;
+        margin: 0;
+        color: var(--text-primary);
+      }
+
+      .aside-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: grid;
+        gap: 0.85rem;
+        font-size: 0.9375rem;
+        color: var(--text-secondary);
+      }
+
+      .aside-list li {
+        padding-bottom: 0.85rem;
+        border-bottom: 1px solid var(--border-subtle);
+      }
+
+      .aside-list li:last-child {
+        padding-bottom: 0;
+        border-bottom: 0;
+      }
+
+      /* 8 e 9. Localização e Horário */
+      .info-split {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2.25rem;
+      }
+
+      @media (min-width: 900px) {
+        .info-split {
+          grid-template-columns: 1fr 1fr;
+          gap: 2.5rem;
+          align-items: stretch;
+        }
+      }
+
+      .panel {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-md);
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1.25rem;
+      }
+
+      @media (min-width: 768px) {
+        .panel {
+          padding: 2rem;
+        }
+      }
+
+      .map-frame {
+        width: 100%;
+        height: 270px;
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-sm);
+        background-color: var(--bg-canvas);
+      }
+
+      .location-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+      }
+
+      .location-actions .btn {
+        flex: 1 1 180px;
+      }
+
+      /* Tabela de horário */
+      .status-line {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        padding: 0.85rem 1rem;
+        border-radius: var(--radius-sm);
+        background-color: var(--bg-canvas);
+        border: 1px solid var(--border-subtle);
+      }
+
+      .status-label {
+        font-weight: 700;
+        font-size: 0.95rem;
+      }
+
+      .status-label.is-open {
+        color: var(--success);
+      }
+
+      .status-label.is-closed {
+        color: var(--gold);
+      }
+
+      .status-detail {
+        font-size: 0.875rem;
+        color: var(--text-secondary);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .hours-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .hours-table th,
+      .hours-table td {
+        padding: 0.72rem 0.65rem;
+        text-align: left;
+        border-bottom: 1px solid var(--border-subtle);
+        font-size: 0.9375rem;
+      }
+
+      .hours-table td:last-child {
+        text-align: right;
+        color: var(--text-secondary);
+      }
+
+      .hours-table tr:last-child th,
+      .hours-table tr:last-child td {
+        border-bottom: 0;
+      }
+
+      .hours-table tr.is-today {
+        background-color: rgba(201, 162, 75, 0.12);
+      }
+
+      .hours-table tr.is-today th,
+      .hours-table tr.is-today td {
+        color: var(--gold-hover);
+        font-weight: 700;
+      }
+
+      .today-note {
+        font-size: 0.8rem;
+        font-weight: 500;
+        color: var(--gold);
+        margin-left: 0.35rem;
+      }
+
+      /* 10. Perguntas Frequentes */
+      .faq-list {
+        display: grid;
+        gap: 0.85rem;
+        max-width: 52rem;
+      }
+
+      .faq-item {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-md);
+        overflow: hidden;
+        transition: border-color var(--transition-fast);
+      }
+
+      .faq-item[open] {
+        border-color: var(--border-gold);
+      }
+
+      .faq-item summary {
+        list-style: none;
+        cursor: pointer;
+        padding: 1.1rem 1.25rem;
+        min-height: 52px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        font-weight: 700;
+        color: var(--text-primary);
+      }
+
+      .faq-item summary::-webkit-details-marker {
+        display: none;
+      }
+
+      .faq-chevron {
+        flex-shrink: 0;
+        color: var(--gold);
+        transition: transform var(--transition-fast);
+      }
+
+      .faq-item[open] .faq-chevron {
+        transform: rotate(180deg);
+      }
+
+      .faq-answer {
+        padding: 0 1.25rem 1.2rem;
+        color: var(--text-secondary);
+        font-size: 0.95rem;
+        margin: 0;
+      }
+
+      /* 11. Rodapé */
+      .site-footer {
+        background-color: #0b0f17;
+        border-top: 1px solid var(--border-gold);
+        padding-block: 3rem 5.25rem;
+      }
+
+      @media (min-width: 768px) {
+        .site-footer {
+          padding-block: 3.5rem 2.75rem;
+        }
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-bottom: 2rem;
+      }
+
+      @media (min-width: 768px) {
+        .footer-grid {
+          grid-template-columns: 1.1fr 1fr 1fr;
+          gap: 2.5rem;
+        }
+      }
+
+      .footer-brand {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      .footer-logo {
+        width: 72px;
+        height: 72px;
+        border-radius: var(--radius-md);
+        object-fit: contain;
+        background-color: var(--bg-canvas);
+        mix-blend-mode: lighten;
+        flex-shrink: 0;
+      }
+
+      .footer-heading {
+        font-family: var(--font-display);
+        font-size: 1.15rem;
+        margin: 0 0 0.6rem;
+        color: var(--text-primary);
+      }
+
+      .footer-text {
+        margin: 0 0 0.45rem;
+        color: var(--text-secondary);
+        font-size: 0.925rem;
+      }
+
+      .footer-link {
+        color: var(--gold);
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+      }
+
+      .footer-link:hover {
+        text-decoration: underline;
+        color: var(--gold-hover);
+      }
+
+      .footer-bottom {
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--border-subtle);
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        font-size: 0.85rem;
+        color: var(--text-muted);
+      }
+
+      @media (min-width: 768px) {
+        .footer-bottom {
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
+        }
+      }
+
+      /* Botão flutuante de WhatsApp */
+      .floating-whatsapp {
+        position: fixed;
+        right: 1rem;
+        bottom: 1rem;
+        z-index: 120;
+        min-height: 48px;
+        padding: 0.65rem 1.05rem;
+        border-radius: var(--radius-md);
+        background-color: var(--gold);
+        color: var(--gold-ink);
+        font-weight: 700;
+        font-size: 0.9rem;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.42);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        transition: background-color var(--transition-fast), transform var(--transition-fast);
+      }
+
+      .floating-whatsapp:hover {
+        background-color: var(--gold-hover);
+        transform: translateY(-2px);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#conteudo-principal">Saltar para o conteúdo principal</a>
+
+    <!-- 1. Topo fixo -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-link" href="#topo" aria-label="Barbearia de Coimbra — Início">
+          <span class="brand-logo-wrap">
+            <img
+              src="/assets/aistudio/1797550331565_7baab33e.jpg"
+              alt="Logótipo da Barbearia de Coimbra"
+              width="40"
+              height="40"
+            />
+          </span>
+          <span class="brand-name">Barbearia de Coimbra</span>
+        </a>
+
+        <nav class="header-nav" aria-label="Navegação principal">
+          <a href="#servicos">Serviços</a>
+          <a href="#trabalhos">Trabalhos</a>
+          <a href="#horario">Horário</a>
+          <a href="#localizacao">Localização</a>
+        </nav>
+
+        <a class="btn btn-primary header-cta" href="#marcacao">Marcar no WhatsApp</a>
+      </div>
+      <div class="barber-stripe" aria-hidden="true"></div>
+    </header>
+
+    <main id="conteudo-principal">
+      <!-- 2. Hero -->
+      <section id="topo" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="hero-rating" aria-label="Classificação 5,0 de 5 no Google com 34 avaliações">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2.4l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.2l-5.8 3.06 1.11-6.46-4.7-4.58 6.49-.94L12 2.4z" />
+              </svg>
+              <span>5,0 no Google · 34 avaliações</span>
+            </div>
+
+            <h1 class="hero-title">Tradição e estilo no centro de Coimbra</h1>
+
+            <p class="hero-subtitle">
+              Cortes clássicos, degradês definidos e cuidado de barba na Rua do Carmo, com
+              atendimento atento e atenção a cada pormenor.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#marcacao">Marcar no WhatsApp</a>
+              <a class="btn btn-secondary" href="#servicos">Ver serviços</a>
+            </div>
+
+            <div class="hero-meta-bar">
+              <span>R. do Carmo 90, 3000-098 Coimbra</span>
+              <span class="hero-meta-sep" aria-hidden="true">·</span>
+              <span>Desde 2026</span>
+              <span class="hero-meta-sep" aria-hidden="true">·</span>
+              <a href="tel:+351920316956" style="text-decoration: none;">+351 920 316 956</a>
+            </div>
+          </div>
+
+          <div class="hero-emblem">
+            <div class="emblem-frame">
+              <img
+                src="/assets/aistudio/1797550331565_7baab33e.jpg"
+                alt="Emblema da Barbearia de Coimbra — Tradição &amp; Estilo, desde 2026"
+                width="400"
+                height="400"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr class="gold-rule" />
+
+      <!-- 3. Serviços -->
+      <section id="servicos" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">Serviços</span>
+            <h2 class="section-title">Cuidado clássico adaptado ao seu estilo</h2>
+            <p class="section-lead">
+              Escolha o serviço pretendido para confirmar o valor diretamente pelo WhatsApp ou
+              avançar para a marcação.
+            </p>
+          </div>
+
+          <div id="services-grid" class="services-grid"></div>
+        </div>
+      </section>
+
+      <hr class="gold-rule" />
+
+      <!-- 4. Sobre -->
+      <section id="sobre" class="section">
+        <div class="container">
+          <div class="about-panel">
+            <div class="about-text">
+              <span class="section-eyebrow">A Barbearia</span>
+              <h2 class="section-title">Barbearia clássica com traço atual</h2>
+              <p>
+                A Barbearia de Coimbra junta o rigor da barbearia tradicional às linhas atuais do
+                corte masculino, num espaço pensado para quem procura um corte limpo e uma barba bem
+                definida.
+              </p>
+              <p>
+                Na Rua do Carmo, cada atendimento decorre com calma, atendimento próximo e atenção
+                ao pormenor, num ambiente descontraído no centro da cidade.
+              </p>
+            </div>
+
+            <div class="about-facts">
+              <div>
+                <span class="about-fact-label">Lema</span>
+                <span class="about-fact-value">Tradição &amp; Estilo</span>
+              </div>
+              <div>
+                <span class="about-fact-label">Fundação</span>
+                <span class="about-fact-value">Desde 2026</span>
+              </div>
+              <div>
+                <span class="about-fact-label">Localização</span>
+                <span class="about-fact-value">R. do Carmo 90, Coimbra</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr class="gold-rule" />
+
+      <!-- 5. Galeria "Os nossos trabalhos" (ocultada automaticamente se não houver imagens) -->
+      <section id="trabalhos" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">Portefólio</span>
+            <h2 class="section-title">Os nossos trabalhos</h2>
+            <p class="section-lead">
+              Exemplos de cortes, degradês, acabamentos de barba e estilos realizados com precisão.
+            </p>
+          </div>
+
+          <div id="gallery-grid" class="gallery-grid"></div>
+        </div>
+      </section>
+
+      <hr id="trabalhos-rule" class="gold-rule" />
+
+      <!-- 6. Avaliações -->
+      <section id="avaliacoes" class="section">
+        <div class="container">
+          <div class="reviews-banner">
+            <div class="reviews-top">
+              <div class="reviews-score-wrap">
+                <div class="reviews-stars" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.4l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.2l-5.8 3.06 1.11-6.46-4.7-4.58 6.49-.94L12 2.4z"/></svg>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.4l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.2l-5.8 3.06 1.11-6.46-4.7-4.58 6.49-.94L12 2.4z"/></svg>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.4l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.2l-5.8 3.06 1.11-6.46-4.7-4.58 6.49-.94L12 2.4z"/></svg>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.4l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.2l-5.8 3.06 1.11-6.46-4.7-4.58 6.49-.94L12 2.4z"/></svg>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.4l2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.2l-5.8 3.06 1.11-6.46-4.7-4.58 6.49-.94L12 2.4z"/></svg>
+                </div>
+                <h2 class="reviews-headline">5,0 · 34 avaliações no Google</h2>
+              </div>
+
+              <a
+                class="btn btn-secondary"
+                href="https://www.google.com/maps/search/?api=1&query=Barbearia+De+Coimbra+R.+Carmo+90+Coimbra"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver no Google
+              </a>
+            </div>
+
+            <div class="reviews-points">
+              <p class="review-point">
+                Quem visita destaca o atendimento atento e simpático desde o primeiro contacto, num
+                ambiente descontraído e sem pressas.
+              </p>
+              <p class="review-point">
+                Os cortes limpos, a transição cuidada dos degradês e a atenção ao pormenor na barba
+                são apontados como pontos fortes do trabalho.
+              </p>
+              <p class="review-point">
+                A localização central na Rua do Carmo e o equilíbrio entre qualidade e preço são
+                também motivos frequentes de recomendação.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr class="gold-rule" />
+
+      <!-- 7. Marcação por WhatsApp -->
+      <section id="marcacao" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">Marcação</span>
+            <h2 class="section-title">Marcar horário pelo WhatsApp</h2>
+            <p class="section-lead">
+              Indique o serviço, o dia e a hora pretendida. O pedido abre diretamente no WhatsApp da
+              barbearia com todos os dados preenchidos.
+            </p>
+          </div>
+
+          <div class="booking-layout">
+            <div class="booking-card">
+              <form id="booking-form" novalidate>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="booking-name">Nome</label>
+                    <input
+                      id="booking-name"
+                      name="name"
+                      type="text"
+                      class="field-control"
+                      placeholder="O seu nome"
+                      autocomplete="name"
+                      required
+                    />
+                    <p id="error-name" class="field-error" aria-live="polite"></p>
+                  </div>
+
+                  <div class="field">
+                    <label for="booking-service">Serviço</label>
+                    <select id="booking-service" name="service" class="field-control" required></select>
+                    <p id="error-service" class="field-error" aria-live="polite"></p>
+                  </div>
+
+                  <div class="field">
+                    <label for="booking-date">Data</label>
+                    <input
+                      id="booking-date"
+                      name="date"
+                      type="date"
+                      class="field-control"
+                      required
+                    />
+                    <p id="date-hint" class="field-hint"></p>
+                    <p id="error-date" class="field-error" aria-live="polite"></p>
+                  </div>
+
+                  <div class="field">
+                    <label for="booking-time">Hora</label>
+                    <select id="booking-time" name="time" class="field-control" required></select>
+                    <p id="time-hint" class="field-hint">Intervalos de 30 em 30 minutos (hora de Portugal).</p>
+                    <p id="error-time" class="field-error" aria-live="polite"></p>
+                  </div>
+
+                  <div class="field field-full">
+                    <label for="booking-notes">Observações (opcional)</label>
+                    <textarea
+                      id="booking-notes"
+                      name="notes"
+                      class="field-control"
+                      placeholder="Ex.: preferência de altura do degradê, estilo da barba ou outra nota"
+                    ></textarea>
+                  </div>
+                </div>
+
+                <div id="form-error-summary" class="form-error-summary" role="alert" hidden></div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">
+                    Enviar pedido no WhatsApp
+                  </button>
+                  <a class="btn btn-ghost" href="tel:+351920316956">
+                    Ligar +351 920 316 956
+                  </a>
+                </div>
+
+                <div id="booking-confirmation" class="booking-confirmation" role="status" aria-live="polite" hidden>
+                  <strong>O pedido só fica confirmado quando a barbearia responder no WhatsApp.</strong>
+                  <p id="confirmation-preview"></p>
+                  <a
+                    id="confirmation-wa-link"
+                    class="btn btn-primary"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Abrir WhatsApp com o pedido
+                  </a>
+                </div>
+              </form>
+            </div>
+
+            <aside class="booking-aside" aria-label="Informações de marcação">
+              <h3 class="aside-title">Como funciona a marcação</h3>
+              <ul class="aside-list">
+                <li>
+                  Os horários disponíveis atualizam automaticamente conforme o dia da semana e a
+                  hora atual em Portugal.
+                </li>
+                <li>
+                  À sexta-feira existe pausa entre as 13:00 e as 15:00, pelo que essas horas não
+                  aparecem na lista.
+                </li>
+                <li>
+                  Caso prefira falar diretamente por chamada, pode utilizar o botão
+                  <strong>Ligar</strong> para o +351 920 316 956.
+                </li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <hr class="gold-rule" />
+
+      <!-- 8 e 9. Localização e Horário -->
+      <section id="localizacao" class="section">
+        <div class="container info-split">
+          <div class="panel">
+            <div>
+              <span class="section-eyebrow">Localização</span>
+              <h2 class="section-title">Onde estamos</h2>
+              <p class="section-lead">R. do Carmo 90, 3000-098 Coimbra</p>
+            </div>
+
+            <iframe
+              class="map-frame"
+              src="https://www.google.com/maps?q=40.2116718,-8.4322553&z=17&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Mapa da Barbearia de Coimbra na Rua do Carmo 90, Coimbra"
+            ></iframe>
+
+            <div class="location-actions">
+              <a
+                class="btn btn-primary"
+                href="https://www.google.com/maps/search/?api=1&query=Barbearia+De+Coimbra+R.+Carmo+90+Coimbra"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Como chegar
+              </a>
+              <a class="btn btn-secondary" href="tel:+351920316956">
+                Ligar
+              </a>
+            </div>
+          </div>
+
+          <div id="horario" class="panel">
+            <div>
+              <span class="section-eyebrow">Horário</span>
+              <h2 class="section-title">Horário de funcionamento</h2>
+            </div>
+
+            <div class="status-line" aria-live="polite">
+              <span id="open-status-label" class="status-label">A verificar horário...</span>
+              <span id="open-status-detail" class="status-detail"></span>
+            </div>
+
+            <table class="hours-table" aria-label="Tabela de horário semanal">
+              <tbody id="hours-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <hr class="gold-rule" />
+
+      <!-- 10. Perguntas frequentes (4) -->
+      <section id="faq" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">Dúvidas</span>
+            <h2 class="section-title">Perguntas frequentes</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>
+                <span>Como posso marcar?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </summary>
+              <p class="faq-answer">
+                Pode marcar através do formulário nesta página, que envia os seus dados diretamente
+                para o WhatsApp da barbearia (+351 920 316 956). O pedido só fica confirmado quando
+                a barbearia responder no WhatsApp.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Quais são as formas de contacto?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </summary>
+              <p class="faq-answer">
+                Pode contactar por WhatsApp ou chamada telefónica através do número +351 920 316 956,
+                ou acompanhar e enviar mensagem pelo Instagram oficial em @barbeariadecoimbra97.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Onde fica a Barbearia de Coimbra?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </summary>
+              <p class="faq-answer">
+                Fica na R. do Carmo 90, 3000-098 Coimbra, no centro da cidade. Pode abrir a rota
+                diretamente através do mapa ou do botão «Como chegar» na secção de localização.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Qual é o horário ao fim de semana?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </summary>
+              <p class="faq-answer">
+                Ao sábado o horário é das 10:00 às 20:00 e ao domingo das 12:00 às 19:00.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 11. Rodapé -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img
+              class="footer-logo"
+              src="/assets/aistudio/1797550331565_7baab33e.jpg"
+              alt="Logótipo da Barbearia de Coimbra"
+              width="72"
+              height="72"
+              loading="lazy"
+            />
+            <div>
+              <h2 class="footer-heading">Barbearia de Coimbra</h2>
+              <p class="footer-text">Tradição &amp; Estilo · Desde 2026</p>
+              <p class="footer-text">R. do Carmo 90, 3000-098 Coimbra</p>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Contacto direto</h3>
+            <p class="footer-text">
+              <a class="footer-link" href="tel:+351920316956">+351 920 316 956</a>
+            </p>
+            <p class="footer-text">
+              <a
+                class="footer-link"
+                href="https://wa.me/351920316956?text=Ol%C3%A1!%20Gostava%20de%20marcar%20na%20Barbearia%20de%20Coimbra."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp direto
+              </a>
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Redes e localização</h3>
+            <p class="footer-text">
+              <a
+                class="footer-link"
+                href="https://www.instagram.com/barbeariadecoimbra97/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram (@barbeariadecoimbra97)
+              </a>
+            </p>
+            <p class="footer-text">
+              <a
+                class="footer-link"
+                href="https://www.google.com/maps/search/?api=1&query=Barbearia+De+Coimbra+R.+Carmo+90+Coimbra"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver no Google Maps
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p style="margin: 0;">
+            Privacidade: este site não utiliza cookies nem análises. Os dados do formulário servem
+            apenas para preparar a mensagem enviada no WhatsApp.
+          </p>
+          <p style="margin: 0;">© 2026 Barbearia de Coimbra</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Botão flutuante de WhatsApp -->
+    <a
+      class="floating-whatsapp"
+      href="https://wa.me/351920316956?text=Ol%C3%A1!%20Gostava%20de%20marcar%20na%20Barbearia%20de%20Coimbra."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Abrir conversa no WhatsApp da Barbearia de Coimbra"
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12.04 2a9.94 9.94 0 0 0-8.57 14.98L2 22l5.18-1.36A9.94 9.94 0 1 0 12.04 2zm5.79 14.08c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.49-.14.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.26 1.63 2.04 1.12 1 2.07 1.31 2.36 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.71.81 2 .95.29.15.49.22.56.34.07.12.07.7-.17 1.38z" />
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+
+    <!-- Lightbox acessível da galeria -->
+    <div id="gallery-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+      <div class="lightbox-dialog">
+        <img id="lightbox-image" src="" alt="" />
+        <div class="lightbox-bar">
+          <p id="lightbox-caption" class="lightbox-caption"></p>
+          <button id="lightbox-close" type="button" class="btn btn-secondary lightbox-close">
+            Fechar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        "use strict";
+
+        // =====================================================================
+        // CONFIGURAÇÃO DE SERVIÇOS E PREÇOS (FÁCIL DE EDITAR)
+        // ---------------------------------------------------------------------
+        // Para definir um preço num serviço, altere `price: null` para um
+        // número (ex.: `price: 15` -> mostra "15 €") ou texto (ex.: `price: "15 €"`).
+        // Quando `price` é `null`, é exibido o botão "Preço pelo WhatsApp".
+        // =====================================================================
+        const SERVICES = [
+          {
+            id: "corte-de-cabelo",
+            name: "Corte de cabelo",
+            description: "Corte clássico ou atual com tesoura e máquina, ajustado ao seu estilo.",
+            price: null
+          },
+          {
+            id: "degrade",
+            name: "Degradê",
+            description: "Transição limpa e gradual nas laterais com contornos definidos.",
+            price: null
+          },
+          {
+            id: "barba",
+            name: "Barba",
+            description: "Aparo, alinhamento e desenho preciso para manter a barba cuidada.",
+            price: null
+          },
+          {
+            id: "corte-e-barba",
+            name: "Corte e barba",
+            description: "Atendimento completo de cabelo e barba na mesma sessão, sem pressas.",
+            price: null
+          },
+          {
+            id: "desenhos-e-riscos",
+            name: "Desenhos e riscos",
+            description: "Riscos definidos e detalhes geométricos feitos com precisão.",
+            price: null
+          },
+          {
+            id: "cabelo-cacheado-e-afro",
+            name: "Cabelo cacheado e afro",
+            description: "Corte cuidado para valorizar a textura natural, volume e definição.",
+            price: null
+          }
+        ];
+
+        // =====================================================================
+        // GALERIA DE TRABALHOS (APENAS IMAGENS ANEXADAS)
+        // Se este array estiver vazio ([]), a secção "Os nossos trabalhos" fica oculta.
+        // =====================================================================
+        const GALLERY_IMAGES = [
+          {
+            src: "/assets/aistudio/951b91e0d9e14a20bc09f87392ced7af_bde3739f.jpg",
+            alt: "Corte com degradê definido nas laterais, topo volumoso e barba alinhada",
+            caption: "Degradê limpo e barba alinhada"
+          },
+          {
+            src: "/assets/aistudio/6be2a1e49b5ad2a4e9e23b0aca9d3e8e_c8b930d8.jpg",
+            alt: "Corte clássico penteado para trás com risco definido e acabamento navalhado",
+            caption: "Corte clássico com risco definido"
+          },
+          {
+            src: "/assets/aistudio/493477188ba9b3871ce035748de39331_36f6a502.jpg",
+            alt: "Cabelo cacheado com degradê limpo nas laterais e contornos definidos",
+            caption: "Cabelo cacheado com degradê"
+          },
+          {
+            src: "/assets/aistudio/e2fe3a3c2a9dc966849e1d583dc18d5c_ca787a82.jpg",
+            alt: "Degradê com desenho geométrico de raio na lateral",
+            caption: "Desenhos e riscos"
+          },
+          {
+            src: "/assets/aistudio/21ef75ff133806f4249acc8978175161_1c9c8aa1.jpg",
+            alt: "Guia de seis formatos e comprimentos de barba identificados de A a F",
+            caption: "Referências de estilo de barba (A a F)"
+          },
+          {
+            src: "/assets/aistudio/a42bb25772f38555a28b2f26b97b354a_2d88dd18.jpg",
+            alt: "Poste de barbeiro clássico iluminado nas cores vermelho, branco e azul",
+            caption: "Poste de barbeiro tradicional"
+          }
+        ];
+
+        const WHATSAPP_NUMBER = "351920316956";
+        const TIMEZONE = "Europe/Lisbon";
+
+        // Horário real por dia da semana (0 = Domingo ... 6 = Sábado)
+        // Intervalos em minutos desde a meia-noite.
+        const WEEKLY_SCHEDULE = [
+          { dow: 1, label: "Segunda-feira", display: "10:00 – 20:00", periods: [[600, 1200]] },
+          { dow: 2, label: "Terça-feira", display: "10:00 – 20:00", periods: [[600, 1200]] },
+          { dow: 3, label: "Quarta-feira", display: "10:00 – 20:00", periods: [[600, 1200]] },
+          { dow: 4, label: "Quinta-feira", display: "10:00 – 20:00", periods: [[600, 1200]] },
+          {
+            dow: 5,
+            label: "Sexta-feira",
+            display: "10:00 – 13:00 · 15:00 – 20:00",
+            periods: [
+              [600, 780],
+              [900, 1200]
+            ]
+          },
+          { dow: 6, label: "Sábado", display: "10:00 – 20:00", periods: [[600, 1200]] },
+          { dow: 0, label: "Domingo", display: "12:00 – 19:00", periods: [[720, 1140]] }
+        ];
+
+        function getScheduleForDow(dow) {
+          return WEEKLY_SCHEDULE.find((item) => item.dow === dow);
+        }
+
+        function formatMinutes(totalMinutes) {
+          const h = Math.floor(totalMinutes / 60);
+          const m = totalMinutes % 60;
+          return `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}`;
+        }
+
+        function getPortugalNow() {
+          const now = new Date();
+          const parts = new Intl.DateTimeFormat("en-GB", {
+            timeZone: TIMEZONE,
+            year: "numeric",
+            month: "2-digit",
+            day: "2-digit",
+            hour: "2-digit",
+            minute: "2-digit",
+            hour12: false
+          }).formatToParts(now);
+
+          const map = {};
+          for (const part of parts) {
+            map[part.type] = part.value;
+          }
+
+          const year = Number(map.year);
+          const month = Number(map.month);
+          const day = Number(map.day);
+          const hour = Number(map.hour) === 24 ? 0 : Number(map.hour);
+          const minute = Number(map.minute);
+          const dateStr = `${map.year}-${map.month}-${map.day}`;
+          const dow = new Date(Date.UTC(year, month - 1, day)).getUTCDay();
+
+          return {
+            year,
+            month,
+            day,
+            hour,
+            minute,
+            minutesOfDay: hour * 60 + minute,
+            dateStr,
+            dow
+          };
+        }
+
+        function getDowFromDateString(dateStr) {
+          if (!/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return null;
+          const [y, m, d] = dateStr.split("-").map(Number);
+          return new Date(Date.UTC(y, m - 1, d)).getUTCDay();
+        }
+
+        function formatDatePt(dateStr) {
+          const [y, m, d] = dateStr.split("-");
+          return `${d}/${m}/${y}`;
+        }
+
+        function buildWhatsAppUrl(message) {
+          return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+        }
+
+        function formatPrice(price) {
+          if (price === null || price === undefined || price === "") return null;
+          if (typeof price === "number") {
+            return `${price.toFixed(2).replace(".", ",").replace(",00", "")} €`;
+          }
+          const text = String(price).trim();
+          return text.includes("€") ? text : `${text} €`;
+        }
+
+        // Renderizar secção de Serviços
+        function renderServices() {
+          const grid = document.getElementById("services-grid");
+          const select = document.getElementById("booking-service");
+          if (!grid || !select) return;
+
+          grid.innerHTML = "";
+          select.innerHTML = '<option value="">Selecione um serviço</option>';
+
+          SERVICES.forEach((service, index) => {
+            const option = document.createElement("option");
+            option.value = service.name;
+            option.textContent = service.name;
+            select.appendChild(option);
+
+            const card = document.createElement("article");
+            card.className = "service-card";
+
+            const body = document.createElement("div");
+
+            const idx = document.createElement("div");
+            idx.className = "service-index";
+            idx.textContent = `${String(index + 1).padStart(2, "0")}.`;
+
+            const title = document.createElement("h3");
+            title.className = "service-name";
+            title.textContent = service.name;
+
+            const desc = document.createElement("p");
+            desc.className = "service-desc";
+            desc.textContent = service.description;
+
+            body.append(idx, title, desc);
+
+            const footer = document.createElement("div");
+            const formattedPrice = formatPrice(service.price);
+
+            if (formattedPrice) {
+              footer.className = "service-footer has-price";
+
+              const priceEl = document.createElement("span");
+              priceEl.className = "service-price";
+              priceEl.textContent = formattedPrice;
+
+              const bookBtn = document.createElement("a");
+              bookBtn.className = "btn btn-secondary service-btn";
+              bookBtn.href = "#marcacao";
+              bookBtn.textContent = "Marcar";
+              bookBtn.addEventListener("click", () => {
+                select.value = service.name;
+              });
+
+              footer.append(priceEl, bookBtn);
+            } else {
+              footer.className = "service-footer";
+
+              const waBtn = document.createElement("a");
+              waBtn.className = "btn btn-secondary service-btn";
+              waBtn.href = buildWhatsAppUrl(
+                `Olá! Gostava de saber o preço do serviço "${service.name}" na Barbearia de Coimbra.`
+              );
+              waBtn.target = "_blank";
+              waBtn.rel = "noopener noreferrer";
+              waBtn.textContent = "Preço pelo WhatsApp";
+
+              footer.appendChild(waBtn);
+            }
+
+            card.append(body, footer);
+            grid.appendChild(card);
+          });
+        }
+
+        // Renderizar Galeria (oculta se não houver imagens)
+        function renderGallery() {
+          const section = document.getElementById("trabalhos");
+          const rule = document.getElementById("trabalhos-rule");
+          const grid = document.getElementById("gallery-grid");
+          if (!section || !grid) return;
+
+          if (!Array.isArray(GALLERY_IMAGES) || GALLERY_IMAGES.length === 0) {
+            section.hidden = true;
+            if (rule) rule.hidden = true;
+            return;
+          }
+
+          section.hidden = false;
+          if (rule) rule.hidden = false;
+          grid.innerHTML = "";
+
+          const lightbox = document.getElementById("gallery-lightbox");
+          const lightboxImg = document.getElementById("lightbox-image");
+          const lightboxCaption = document.getElementById("lightbox-caption");
+          const lightboxClose = document.getElementById("lightbox-close");
+          let lastFocusedEl = null;
+
+          function closeLightbox() {
+            if (!lightbox) return;
+            lightbox.hidden = true;
+            if (lastFocusedEl && typeof lastFocusedEl.focus === "function") {
+              lastFocusedEl.focus();
+            }
+          }
+
+          if (lightbox && lightboxClose) {
+            lightboxClose.addEventListener("click", closeLightbox);
+            lightbox.addEventListener("click", (event) => {
+              if (event.target === lightbox) closeLightbox();
+            });
+            document.addEventListener("keydown", (event) => {
+              if (event.key === "Escape" && !lightbox.hidden) {
+                closeLightbox();
+              }
+            });
+          }
+
+          GALLERY_IMAGES.forEach((item) => {
+            const figure = document.createElement("figure");
+            figure.className = "gallery-item";
+
+            const trigger = document.createElement("button");
+            trigger.type = "button";
+            trigger.className = "gallery-trigger";
+            trigger.setAttribute("aria-label", `Ampliar imagem: ${item.caption || item.alt}`);
+
+            const img = document.createElement("img");
+            img.src = item.src;
+            img.alt = item.alt || "Trabalho realizado na Barbearia de Coimbra";
+            img.loading = "lazy";
+            img.decoding = "async";
+
+            img.addEventListener("error", () => {
+              trigger.innerHTML = "";
+              const fallback = document.createElement("div");
+              fallback.className = "gallery-fallback";
+              fallback.textContent = item.caption || "Imagem indisponível";
+              trigger.appendChild(fallback);
+            });
+
+            trigger.appendChild(img);
+
+            if (item.caption) {
+              const cap = document.createElement("figcaption");
+              cap.className = "gallery-caption";
+              cap.textContent = item.caption;
+              trigger.appendChild(cap);
+            }
+
+            trigger.addEventListener("click", () => {
+              if (!lightbox || !lightboxImg || !lightboxCaption) return;
+              lastFocusedEl = document.activeElement;
+              lightboxImg.src = item.src;
+              lightboxImg.alt = item.alt || item.caption || "";
+              lightboxCaption.textContent = item.caption || item.alt || "";
+              lightbox.hidden = false;
+              lightboxClose.focus();
+            });
+
+            figure.appendChild(trigger);
+            grid.appendChild(figure);
+          });
+        }
+
+        // Renderizar Tabela de Horário e Estado (hora de Portugal)
+        function renderScheduleTableAndStatus() {
+          const tbody = document.getElementById("hours-table-body");
+          const statusLabel = document.getElementById("open-status-label");
+          const statusDetail = document.getElementById("open-status-detail");
+          if (!tbody || !statusLabel || !statusDetail) return;
+
+          const ptNow = getPortugalNow();
+          tbody.innerHTML = "";
+
+          WEEKLY_SCHEDULE.forEach((entry) => {
+            const row = document.createElement("tr");
+            const isToday = entry.dow === ptNow.dow;
+            if (isToday) {
+              row.className = "is-today";
+              row.setAttribute("aria-current", "date");
+            }
+
+            const th = document.createElement("th");
+            th.scope = "row";
+            th.textContent = entry.label;
+
+            if (isToday) {
+              const note = document.createElement("span");
+              note.className = "today-note";
+              note.textContent = "(Hoje)";
+              th.appendChild(note);
+            }
+
+            const td = document.createElement("td");
+            td.textContent = entry.display;
+
+            row.append(th, td);
+            tbody.appendChild(row);
+          });
+
+          const todaySchedule = getScheduleForDow(ptNow.dow);
+          const nowMins = ptNow.minutesOfDay;
+          let activePeriod = null;
+          let nextOpening = null;
+
+          if (todaySchedule) {
+            for (const [start, end] of todaySchedule.periods) {
+              if (nowMins >= start && nowMins < end) {
+                activePeriod = [start, end];
+                break;
+              }
+              if (nowMins < start && !nextOpening) {
+                nextOpening = start;
+              }
+            }
+          }
+
+          if (activePeriod) {
+            statusLabel.textContent = "Aberto agora";
+            statusLabel.className = "status-label is-open";
+            statusDetail.textContent = `Hora em Portugal: ${formatMinutes(nowMins)} · Fecha às ${formatMinutes(activePeriod[1])}`;
+          } else {
+            statusLabel.textContent = "Fechado";
+            statusLabel.className = "status-label is-closed";
+            if (nextOpening !== null) {
+              statusDetail.textContent = `Hora em Portugal: ${formatMinutes(nowMins)} · Abre hoje às ${formatMinutes(nextOpening)}`;
+            } else {
+              const tomorrowSchedule = getScheduleForDow((ptNow.dow + 1) % 7);
+              const tomorrowOpen = tomorrowSchedule ? formatMinutes(tomorrowSchedule.periods[0][0]) : "10:00";
+              statusDetail.textContent = `Hora em Portugal: ${formatMinutes(nowMins)} · Abre amanhã às ${tomorrowOpen}`;
+            }
+          }
+        }
+
+        // Gerar horas disponíveis de 30 em 30 minutos para a data escolhida
+        function getAvailableSlotsForDate(dateStr) {
+          const dow = getDowFromDateString(dateStr);
+          if (dow === null) return { schedule: null, slots: [], isToday: false };
+
+          const schedule = getScheduleForDow(dow);
+          if (!schedule) return { schedule: null, slots: [], isToday: false };
+
+          const ptNow = getPortugalNow();
+          const isToday = dateStr === ptNow.dateStr;
+          const slots = [];
+
+          for (const [start, end] of schedule.periods) {
+            // Última marcação possível 30 minutos antes do encerramento
+            for (let m = start; m <= end - 30; m += 30) {
+              if (isToday && m <= ptNow.minutesOfDay) {
+                continue;
+              }
+              slots.push(formatMinutes(m));
+            }
+          }
+
+          return { schedule, slots, isToday };
+        }
+
+        function setupBookingForm() {
+          const form = document.getElementById("booking-form");
+          const nameInput = document.getElementById("booking-name");
+          const serviceSelect = document.getElementById("booking-service");
+          const dateInput = document.getElementById("booking-date");
+          const timeSelect = document.getElementById("booking-time");
+          const notesInput = document.getElementById("booking-notes");
+
+          const dateHint = document.getElementById("date-hint");
+          const timeHint = document.getElementById("time-hint");
+          const errorSummary = document.getElementById("form-error-summary");
+          const confirmation = document.getElementById("booking-confirmation");
+          const confirmationPreview = document.getElementById("confirmation-preview");
+          const confirmationLink = document.getElementById("confirmation-wa-link");
+
+          const errorFields = {
+            name: document.getElementById("error-name"),
+            service: document.getElementById("error-service"),
+            date: document.getElementById("error-date"),
+            time: document.getElementById("error-time")
+          };
+
+          const ptNow = getPortugalNow();
+          dateInput.min = ptNow.dateStr;
+          dateInput.value = ptNow.dateStr;
+
+          function updateTimeOptions() {
+            const currentSelection = timeSelect.value;
+            const dateStr = dateInput.value;
+            const { schedule, slots, isToday } = getAvailableSlotsForDate(dateStr);
+
+            timeSelect.innerHTML = "";
+
+            if (!dateStr || !schedule) {
+              const opt = document.createElement("option");
+              opt.value = "";
+              opt.textContent = "Escolha primeiro uma data válida";
+              timeSelect.appendChild(opt);
+              dateHint.textContent = "";
+              return;
+            }
+
+            if (schedule.dow === 5) {
+              dateHint.textContent = "Sexta-feira: 10:00–13:00 e 15:00–20:00 (pausa 13:00–15:00).";
+            } else {
+              dateHint.textContent = `${schedule.label}: ${schedule.display}.`;
+            }
+
+            if (slots.length === 0) {
+              const opt = document.createElement("option");
+              opt.value = "";
+              opt.textContent = isToday
+                ? "Sem horas disponíveis hoje — escolha outro dia"
+                : "Sem horas disponíveis";
+              timeSelect.appendChild(opt);
+              timeHint.textContent = isToday
+                ? "Já passaram todas as horas de hoje. Selecione uma data futura."
+                : "Intervalos de 30 em 30 minutos (hora de Portugal).";
+              return;
+            }
+
+            timeHint.textContent = "Intervalos de 30 em 30 minutos (hora de Portugal).";
+
+            const placeholder = document.createElement("option");
+            placeholder.value = "";
+            placeholder.textContent = "Escolha a hora";
+            timeSelect.appendChild(placeholder);
+
+            slots.forEach((slot) => {
+              const opt = document.createElement("option");
+              opt.value = slot;
+              opt.textContent = slot;
+              timeSelect.appendChild(opt);
+            });
+
+            if (slots.includes(currentSelection)) {
+              timeSelect.value = currentSelection;
+            }
+          }
+
+          function clearErrors() {
+            Object.values(errorFields).forEach((el) => {
+              if (el) el.textContent = "";
+            });
+            [nameInput, serviceSelect, dateInput, timeSelect].forEach((el) => {
+              el.removeAttribute("aria-invalid");
+            });
+            errorSummary.hidden = true;
+            errorSummary.textContent = "";
+          }
+
+          dateInput.addEventListener("change", () => {
+            updateTimeOptions();
+            errorFields.date.textContent = "";
+            errorFields.time.textContent = "";
+          });
+
+          nameInput.addEventListener("input", () => {
+            errorFields.name.textContent = "";
+            nameInput.removeAttribute("aria-invalid");
+          });
+
+          serviceSelect.addEventListener("change", () => {
+            errorFields.service.textContent = "";
+            serviceSelect.removeAttribute("aria-invalid");
+          });
+
+          timeSelect.addEventListener("change", () => {
+            errorFields.time.textContent = "";
+            timeSelect.removeAttribute("aria-invalid");
+          });
+
+          updateTimeOptions();
+
+          form.addEventListener("submit", (event) => {
+            event.preventDefault();
+            clearErrors();
+
+            const freshPtNow = getPortugalNow();
+            dateInput.min = freshPtNow.dateStr;
+
+            const name = nameInput.value.trim();
+            const service = serviceSelect.value.trim();
+            const dateStr = dateInput.value;
+            const time = timeSelect.value;
+            const notes = notesInput.value.trim();
+
+            const errors = [];
+
+            if (name.length < 2) {
+              const msg = "Indique o seu nome (mínimo 2 caracteres).";
+              errorFields.name.textContent = msg;
+              nameInput.setAttribute("aria-invalid", "true");
+              errors.push(msg);
+            }
+
+            if (!service) {
+              const msg = "Selecione o serviço pretendido.";
+              errorFields.service.textContent = msg;
+              serviceSelect.setAttribute("aria-invalid", "true");
+              errors.push(msg);
+            }
+
+            if (!dateStr || dateStr < freshPtNow.dateStr) {
+              const msg = "Escolha uma data igual ou posterior a hoje.";
+              errorFields.date.textContent = msg;
+              dateInput.setAttribute("aria-invalid", "true");
+              errors.push(msg);
+            }
+
+            const { slots } = getAvailableSlotsForDate(dateStr);
+            if (!time || !slots.includes(time)) {
+              const msg =
+                slots.length === 0 && dateStr === freshPtNow.dateStr
+                  ? "Já não existem horas disponíveis para hoje. Escolha outro dia."
+                  : "Selecione uma hora disponível dentro do horário do dia escolhido.";
+              errorFields.time.textContent = msg;
+              timeSelect.setAttribute("aria-invalid", "true");
+              errors.push(msg);
+            }
+
+            if (errors.length > 0) {
+              confirmation.hidden = true;
+              errorSummary.hidden = false;
+              errorSummary.textContent = `Corrija os seguintes campos: ${errors.join(" ")}`;
+              const firstInvalid = form.querySelector('[aria-invalid="true"]');
+              if (firstInvalid) firstInvalid.focus();
+              return;
+            }
+
+            const formattedDate = formatDatePt(dateStr);
+            let message = `Olá! Gostava de marcar na Barbearia de Coimbra. Nome: ${name}. Serviço: ${service}. Data: ${formattedDate}. Hora: ${time}.`;
+            if (notes) {
+              message += ` Obs.: ${notes}`;
+            }
+
+            const waUrl = buildWhatsAppUrl(message);
+
+            confirmationPreview.textContent = `Resumo enviado: ${service} para ${formattedDate} às ${time}.`;
+            confirmationLink.href = waUrl;
+            confirmation.hidden = false;
+
+            // Abrir WhatsApp sem recorrer a window.open()
+            const tempLink = document.createElement("a");
+            tempLink.href = waUrl;
+            tempLink.target = "_blank";
+            tempLink.rel = "noopener noreferrer";
+            tempLink.style.display = "none";
+            document.body.appendChild(tempLink);
+            tempLink.click();
+            document.body.removeChild(tempLink);
+          });
+        }
+
+        // Inicialização
+        renderServices();
+        renderGallery();
+        renderScheduleTableAndStatus();
+        setupBookingForm();
+
+        // Atualizar estado aberto/fechado a cada 60 segundos
+        window.setInterval(renderScheduleTableAndStatus, 60000);
+      })();
+    </script>
+  </body>
+</html>
